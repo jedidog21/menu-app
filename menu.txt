@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 This is the main dish
+=======
+This is the dessert
+>>>>>>> update-dessert
